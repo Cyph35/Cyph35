@@ -10,7 +10,7 @@ Full-stack developer in Polomolok, PH. I take ideas from first sketch to a worki
 | --- | --- | --- | --- |
 | [Tossi](https://tossi-henna.vercel.app/) | Flick photos to nearby devices. No account needed. | iPhone · Mac · Android | In progress |
 | [COTS Watch](https://github.com/Cyph35/COTS-WEBSITE) | Finds reef-eating starfish in video and maps where they are. Capstone with DENR XII. | Python · YOLO · React | In progress |
-| [FOCUS](https://focus-two-sigma.vercel.app/) | A fatigue check senior high students take after exams. | React · Express · Supabase | Paused |
+| [FOCUS](https://focus-two-sigma.vercel.app/) | A fatigue check senior high students take after exams. | React · Express · Supabase | Completed |
 | [JARVIS](https://github.com/Cyph35/J-RVIS) | A voice assistant that runs fully on a Mac. No cloud. | React · Tauri · Python · MLX | In progress |
 | Mora | Track spending and savings. Works offline. Team project. | React · Capacitor · SQLite | In progress |
 | [Inkling](https://mr-ink-chi.vercel.app/) | Save links from any app. It tags them for you. | React · Capacitor | In progress |
