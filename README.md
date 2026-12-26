@@ -1,23 +1,26 @@
-### Hi, I'm Klint 👋
+### Hi, I'm Klint. I build apps and websites. 👋
 
-BSIT student at MSU General Santos. I build full-stack web apps, Apple-platform tools and computer-vision systems, with a side interest in applied cybersecurity.
+Full-stack developer in Polomolok, PH. I take ideas from first sketch to a working app people can use.
 
-**Now:** finishing **COTS on CAM**, my capstone. It counts crown-of-thorns starfish in reef survey video and classifies infestation levels for Sarangani Bay.
+**Open to freelance work and internships.**
 
-#### Featured work
+#### Work
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [COTS on CAM](https://github.com/Cyph35/COTS-WEBSITE) · [demo](https://cyph35.github.io/COTS-WEBSITE/) | Starfish detection and reef infestation scoring for a protected area office | Python · YOLO · FastAPI · React |
-| [Tossi](https://tossi-henna.vercel.app) | Throw photos, videos and files between iPhone and Mac | Swift |
-| [Inkling](https://mr-ink-chi.vercel.app) | Save links from anywhere, auto-tagged. No account, no ads, no tracking | TypeScript · HTML |
-| [FOCUS](https://github.com/Cyph35/FOCUS) · [live](https://focus-lyart-gamma.vercel.app) | Study fatigue assessment for students | React · Express · Supabase |
-| [Sugilanon sa Kalinaw](https://github.com/Cyph35/MINSU) · [live](https://minsu-bay.vercel.app) | Interactive map of peace stories across Mindanao, Sulu and Palawan | Next.js · TypeScript · Tailwind |
+| Project | What it does | Built with | Status |
+| --- | --- | --- | --- |
+| [Tossi](https://tossi-henna.vercel.app/) | Flick photos to nearby devices. No account needed. | iPhone · Mac · Android | In progress |
+| [COTS Watch](https://github.com/Cyph35/COTS-WEBSITE) | Finds reef-eating starfish in video and maps where they are. Capstone with DENR XII. | Python · YOLO · React | In progress |
+| [FOCUS](https://focus-two-sigma.vercel.app/) | A fatigue check senior high students take after exams. | React · Express · Supabase | Paused |
+| [JARVIS](https://github.com/Cyph35/J-RVIS) | A voice assistant that runs fully on a Mac. No cloud. | React · Tauri · Python · MLX | In progress |
+| Mora | Track spending and savings. Works offline. Team project. | React · Capacitor · SQLite | In progress |
+| [Inkling](https://mr-ink-chi.vercel.app/) | Save links from any app. It tags them for you. | React · Capacitor | In progress |
 
-#### Stack
+#### What I build
 
-TypeScript · React · Next.js · Node.js · Tailwind CSS · Supabase · Python · FastAPI · YOLO · Swift
+Websites and web apps · Apps for iPhone, Android, Mac and Windows · Dashboards and admin tools · AI features: vision, voice and chat · Backends, APIs and databases
 
 #### Find me
 
 [Portfolio](https://klint-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/klint-vincent-lloren-developergenji) · [Email](mailto:llorenklintvincent@gmail.com)
+
+English · Tagalog · Cebuano
